@@ -3,9 +3,10 @@ import java.util.Scanner;
 public class Tugas2Arrays {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        
-        String menu [] = {"Nasi Goreng", "Mie Goreng", "Roti Bakar", "Kentang Goreng", "Teh Tarik", "Cappuccino", "Chocolate Ice"}; 
-        int harga [] = {15000, 13000, 10000, 12000, 8000, 18000, 20000};
+
+        String menu[] = { "Nasi Goreng", "Mie Goreng", "Roti Bakar", "Kentang Goreng", "Teh Tarik", "Cappuccino",
+                "Chocolate Ice" };
+        int harga[] = { 15000, 13000, 10000, 12000, 8000, 18000, 20000 };
 
         System.out.println("======= DAFTAR MENU KAFE =======");
         for (int i = 0; i < menu.length; i++) {
@@ -23,7 +24,7 @@ public class Tugas2Arrays {
         } while (jumlahPesanan < 1);
 
         sc.nextLine();
-        String pesanan [] = new String[jumlahPesanan];
+        String pesanan[] = new String[jumlahPesanan];
         int totalBiaya = 0;
 
         System.out.println("\n======= INPUT PESANAN =======");
@@ -41,15 +42,18 @@ public class Tugas2Arrays {
                 }
                 if (indeks == -1) {
                     System.out.println("Menu tidak tersedia! Silakan input kembali.");
+                } else {
+                    System.out.println("Menu ditemukan: " + menu[indeks]);
+                    System.out.println("Harga: Rp" + harga[indeks]);
                 }
             } while (indeks == -1);
-            pesanan [i] = menu [indeks];
-            totalBiaya += harga [indeks];
+            pesanan[i] = menu[indeks];
+            totalBiaya += harga[indeks];
         }
 
         System.out.println("\n======= STRUK PEMESANAN =======");
         for (int i = 0; i < pesanan.length; i++) {
-            System.out.println((i + 1) + ". " + pesanan [i]);
+            System.out.println((i + 1) + ". " + pesanan[i]);
         }
 
         System.out.println("--------------------------------");
