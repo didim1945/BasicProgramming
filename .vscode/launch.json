@@ -1,0 +1,476 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "PengunjungCafe12",
+            "request": "launch",
+            "mainClass": "PengunjungCafe12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "adadk",
+            "request": "launch",
+            "mainClass": "adadk",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ArrayBilangan12",
+            "request": "launch",
+            "mainClass": "ArrayBilangan12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "ArrayNilai12",
+            "request": "launch",
+            "mainClass": "ArrayNilai12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "ArrayRataNilai12",
+            "request": "launch",
+            "mainClass": "ArrayRataNilai12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "AsistenPraktikum12",
+            "request": "launch",
+            "mainClass": "AsistenPraktikum12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "BankDimas",
+            "request": "launch",
+            "mainClass": "BankDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Bioskop12",
+            "request": "launch",
+            "mainClass": "Bioskop12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Bioskop12Array",
+            "request": "launch",
+            "mainClass": "Bioskop12Array",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "BioskopWithScanner12",
+            "request": "launch",
+            "mainClass": "BioskopWithScanner12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "ContohOperator12",
+            "request": "launch",
+            "mainClass": "ContohOperator12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "ContohOperatorDimas",
+            "request": "launch",
+            "mainClass": "ContohOperatorDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "ContohTipeDataDimas",
+            "request": "launch",
+            "mainClass": "ContohTipeDataDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "ContohVariabelDimas",
+            "request": "launch",
+            "mainClass": "ContohVariabelDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "GajiKaryawan",
+            "request": "launch",
+            "mainClass": "GajiKaryawan",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Kafe12",
+            "request": "launch",
+            "mainClass": "Kafe12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "KafeDoWhile12",
+            "request": "launch",
+            "mainClass": "KafeDoWhile12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "KonsultanPajak12",
+            "request": "launch",
+            "mainClass": "KonsultanPajak12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "LatihanDimas",
+            "request": "launch",
+            "mainClass": "LatihanDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "MenghitungLuasPersegiPanjang12",
+            "request": "launch",
+            "mainClass": "MenghitungLuasPersegiPanjang12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "MenghitungTotalBayar12",
+            "request": "launch",
+            "mainClass": "MenghitungTotalBayar12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "MyFirstJavaDimas",
+            "request": "launch",
+            "mainClass": "MyFirstJavaDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "NestedAksesLab12",
+            "request": "launch",
+            "mainClass": "NestedAksesLab12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "NestedUjianSkripsi12",
+            "request": "launch",
+            "mainClass": "NestedUjianSkripsi12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "NilaiKelompok12",
+            "request": "launch",
+            "mainClass": "NilaiKelompok12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Numbers12",
+            "request": "launch",
+            "mainClass": "Numbers12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "NusantaraPay12",
+            "request": "launch",
+            "mainClass": "NusantaraPay12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "OperatorAritmatika",
+            "request": "launch",
+            "mainClass": "OperatorAritmatika",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "OperatorLogikaWifi12",
+            "request": "launch",
+            "mainClass": "OperatorLogikaWifi12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Parkir12",
+            "request": "launch",
+            "mainClass": "Parkir12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "PemilihanIf12",
+            "request": "launch",
+            "mainClass": "PemilihanIf12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "PemilihanIfElse12",
+            "request": "launch",
+            "mainClass": "PemilihanIfElse12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "PemilihanSwitch12",
+            "request": "launch",
+            "mainClass": "PemilihanSwitch12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Quiz212",
+            "request": "launch",
+            "mainClass": "Quiz212",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "RSHarapanKita12",
+            "request": "launch",
+            "mainClass": "RSHarapanKita12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Rectangle12",
+            "request": "launch",
+            "mainClass": "Rectangle12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "RobotArmDimas",
+            "request": "launch",
+            "mainClass": "RobotArmDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "SIAKAD12",
+            "request": "launch",
+            "mainClass": "SIAKAD12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "SearchNilai12",
+            "request": "launch",
+            "mainClass": "SearchNilai12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "SegitigaDimas",
+            "request": "launch",
+            "mainClass": "SegitigaDimas",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "SiakadFor12",
+            "request": "launch",
+            "mainClass": "SiakadFor12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "SiakadWhile12",
+            "request": "launch",
+            "mainClass": "SiakadWhile12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "SortNilai12",
+            "request": "launch",
+            "mainClass": "SortNilai12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Star12",
+            "request": "launch",
+            "mainClass": "Star12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "StudiKasus1",
+            "request": "launch",
+            "mainClass": "StudiKasus1",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "StudiKasus1JB2",
+            "request": "launch",
+            "mainClass": "StudiKasus1JB2",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "StudiKasus1Jobsheet2",
+            "request": "launch",
+            "mainClass": "StudiKasus1Jobsheet2",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "StudiKasus2",
+            "request": "launch",
+            "mainClass": "StudiKasus2",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "StudiKasus2JB2",
+            "request": "launch",
+            "mainClass": "StudiKasus2JB2",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "StudiKasus2Jobsheet2",
+            "request": "launch",
+            "mainClass": "StudiKasus2Jobsheet2",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "TokoBuku12",
+            "request": "launch",
+            "mainClass": "TokoBuku12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Triangle12",
+            "request": "launch",
+            "mainClass": "Triangle12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas1",
+            "request": "launch",
+            "mainClass": "Tugas1",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas12",
+            "request": "launch",
+            "mainClass": "Tugas12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas1Arrays",
+            "request": "launch",
+            "mainClass": "Tugas1Arrays",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas1Pemilihan12",
+            "request": "launch",
+            "mainClass": "Tugas1Pemilihan12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas1_12",
+            "request": "launch",
+            "mainClass": "Tugas1_12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas2",
+            "request": "launch",
+            "mainClass": "Tugas2",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas2Arrays",
+            "request": "launch",
+            "mainClass": "Tugas2Arrays",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas2PemilihanIf12",
+            "request": "launch",
+            "mainClass": "Tugas2PemilihanIf12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas2_12",
+            "request": "launch",
+            "mainClass": "Tugas2_12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "Tugas3_12",
+            "request": "launch",
+            "mainClass": "Tugas3_12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "TugasAntrean12",
+            "request": "launch",
+            "mainClass": "TugasAntrean12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "TugasParkir12",
+            "request": "launch",
+            "mainClass": "TugasParkir12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "quiz1",
+            "request": "launch",
+            "mainClass": "quiz1",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
+            "name": "uts",
+            "request": "launch",
+            "mainClass": "uts",
+            "projectName": "PrakDasPro_898f127d"
+        }
+    ]
+}
