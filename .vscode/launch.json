@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "HitungBalok12",
+            "request": "launch",
+            "mainClass": "HitungBalok12",
+            "projectName": "PrakDasPro_898f127d"
+        },
+        {
+            "type": "java",
             "name": "PengunjungCafe12",
             "request": "launch",
             "mainClass": "PengunjungCafe12",
