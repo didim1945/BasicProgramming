@@ -12,9 +12,9 @@ public class HitungBalok12 {
         System.out.print("Masukkan tinggi: ");
         t = sc.nextInt();
 
-        L = p * l;
+        L = hitungLuas(p, l);
         System.out.println("Luas persegi panjang adalah " + L);
-        vol = p * l * t;
+        vol = hitungVolume(t, p, l);
         System.out.println("Volume balok adalah " + vol);
         sc.close();
     }
