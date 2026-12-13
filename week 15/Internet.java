@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Mbps {
+public class Internet {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -16,23 +16,23 @@ public class Mbps {
         }
 
         System.out.println("Failed tests: " + failedCount);
-        double avg = calculatedAverage(testResult, failedCount);
-        System.out.println("Succes test average: " + avg);
+        double avg = calculateAverage(testResult, failedCount);
+        System.out.println("Success test average: " + avg);
         String status = determineStatus(avg);
         System.out.println("Status: "+ status);
         sc.close();
     }
 
-    static double calculatedAverage(double[] testResult, int failedCount) {
+    static double calculateAverage(double[] testResult, int failedCount) {
         double total = 0;
-        int succesCount = testResult.length - failedCount;
+        int successCount = testResult.length - failedCount;
         for (double value : testResult) {
             total += value;
         }
-        if (succesCount == 0) {
+        if (successCount == 0) {
             return 0;
         }
-        return total / succesCount;
+        return total / successCount;
     }
 
     static String determineStatus(double average) {
